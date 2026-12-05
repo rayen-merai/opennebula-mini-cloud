@@ -1,6 +1,5 @@
 # Private Mini-Cloud with OpenNebula
 
-School project (ISI, Topic 3): a small **private IaaS cloud** built with **OpenNebula**. It can **create, isolate, monitor, snapshot, back up and restore** virtual machines from one web interface.
 
 ```mermaid
 flowchart LR
