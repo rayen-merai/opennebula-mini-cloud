@@ -44,7 +44,6 @@ images/    schéma d'architecture
 - Snapshots de VM et de disque (création, restauration, suppression)
 - Sauvegarde et restauration d'une VM (datastore rsync)
 
-Voir [docs/procedure-exploitation.md](docs/procedure-exploitation.md) pour les commandes d'administration.
 
 ## Technologies
 
