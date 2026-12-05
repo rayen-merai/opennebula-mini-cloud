@@ -1,0 +1,7 @@
+# Réseau virtuel isolé : bridge sans interface physique (pas de PHYDEV)
+NAME            = "private-isolated"
+VN_MAD          = "bridge"
+BRIDGE          = "br-iso"
+NETWORK_ADDRESS = "10.10.10.0"
+NETWORK_MASK    = "255.255.255.0"
+AR = [ TYPE = "IP4", IP = "10.10.10.10", SIZE = "20" ]

@@ -1,0 +1,8 @@
+# Datastore de sauvegarde (driver rsync, stockage sur le front-end)
+NAME       = "backups"
+TYPE       = "BACKUP_DS"
+DS_MAD     = "rsync"
+TM_MAD     = "-"
+RSYNC_HOST = "nebula-ctl"
+RSYNC_USER = "oneadmin"
+BASE_PATH  = "/var/lib/one/datastores/"

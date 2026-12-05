@@ -1,0 +1,3 @@
+# À ajouter dans /etc/hosts sur nebula-ctl et nebula-kvm
+192.168.236.131  nebula-ctl
+192.168.236.130  nebula-kvm
